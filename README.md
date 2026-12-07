@@ -273,4 +273,4 @@ Ovaj workflow omogućava:
 * Stabilniji projekat
 
 📌 Idealno za CI (Continuous Integration) u Laravel projektima.
-
+Ova linija je dodata naknadno
