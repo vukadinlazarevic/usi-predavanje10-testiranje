@@ -274,3 +274,4 @@ Ovaj workflow omogućava:
 
 📌 Idealno za CI (Continuous Integration) u Laravel projektima.
 Ova linija je dodata naknadno
+Ova linija je dodata naknadno, grupa 3s2
