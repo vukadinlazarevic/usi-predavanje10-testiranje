@@ -17,7 +17,7 @@ class AdvertisementController extends Controller
 
         return view("advertisement.index", [
             'advertisements' => $advertisements,
-        ]);
+        ])
     }
 
     public function create(Request $request)
